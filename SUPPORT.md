@@ -1,2 +1,3 @@
-# palmAiCodex SUPPORT.md
-Contact palmyflask@outlook.com
+# Support
+
+Help: palmyflask@outlook.com. Include version, OS, steps to reproduce.

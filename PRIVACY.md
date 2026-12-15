@@ -1,2 +1,3 @@
-# palmAiCodex PRIVACY.md
-Contact palmyflask@outlook.com
+# Privacy
+
+palmAiCodex runs locally. No data sold. Contact: palmyflask@outlook.com

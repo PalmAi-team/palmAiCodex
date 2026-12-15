@@ -1,2 +1,3 @@
-# palmAiCodex CODE_OF_CONDUCT.md
-Contact palmyflask@outlook.com
+# Code of Conduct
+
+Be kind, respectful, no harassment. Report: palmyflask@outlook.com
