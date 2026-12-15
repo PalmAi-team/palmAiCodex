@@ -1,1 +1,2 @@
-# palmAiCodex SECURITY.md
+# Security
+Report palmyflask@outlook.com

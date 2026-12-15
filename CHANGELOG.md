@@ -1,1 +1,2 @@
-# palmAiCodex CHANGELOG.md
+# Changelog
+## v0.1.0 palmAiCodex
