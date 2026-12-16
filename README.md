@@ -13,6 +13,7 @@ Note: palmAi-Setup.exe is a placeholder, not a full installer yet.
 - Website: https://palmai-team.github.io/Palmy-Flask-Business/
 - Email: palmyflask@outlook.com
 - WhatsApp: https://wa.me/13412043164
+- MCP (Cloudflare): https://palmaicodex-mcp.areturns13.workers.dev/
 
 ## About
 Professional folders/files, real original code, Rust/Python/TypeScript/JavaScript/PowerShell/Shell.
