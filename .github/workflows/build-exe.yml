@@ -1,0 +1,12 @@
+name: build-exe
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gcc src/exe/main.c -o palmAi.exe -mwindows
+      - uses: actions/upload-artifact@v4
+        with:
+          name: palmAi-exe
+          path: palmAi.exe
