@@ -1,1 +1,15 @@
-{"name":"palmaicodex","version":"1.0.0","main":"src/main.js"}
+{
+  "name": "@palmy-flask/palmaicodex",
+  "version": "1.0.0",
+  "description": "palmAiCodex by Jayden Imel, Palmy Flask Business",
+  "main": "index.js",
+  "bin": { "palmaicodex": "bin/palmaicodex.js" },
+  "scripts": { "test": "node -e \"const p=require('./index');if(!p.info().name)process.exit(1);console.log('palmaicodex ok')\"" },
+  "keywords": ["palmaicodex","palmai","ai","coding"],
+  "author": "Jayden Imel",
+  "license": "UNLICENSED",
+  "repository": { "type": "git", "url": "https://github.com/PalmAi-team/palmAiCodex.git" },
+  "homepage": "https://palmai-team.github.io/palmAiCodex/",
+  "engines": { "node": ">=18" },
+  "files": ["index.js","bin/","README.md","LICENSE.md"]
+}
